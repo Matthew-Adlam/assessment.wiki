@@ -1,0 +1,1 @@
+The game is like cops and robbers, you have to try and avoid the cops and their weapons while gathering as much loot as possible.
