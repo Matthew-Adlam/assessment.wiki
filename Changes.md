@@ -1,0 +1,1 @@
+I made a change - added another cop. I did this because of the fact that a player can camp at the bottom of the screen and avoid all cops forever.
