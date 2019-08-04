@@ -7,6 +7,7 @@ An implication I have considered in this game is colour blindness. Most of the g
 ### Usability - General
 
 
+
 ### Privacy
 
 I have also considered privacy. 
