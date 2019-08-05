@@ -1,1 +1,3 @@
-Note: All images are royalty free.
+# Notes
+* Note: All images are royalty free.
+* 
