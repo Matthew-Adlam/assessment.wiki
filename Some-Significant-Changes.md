@@ -1,6 +1,12 @@
 # Some Significant Changes
 ### Cop Added
-I made a change - added another cop. I did this because of the fact that a player can camp at the bottom of the screen and avoid all cops forever.
+I made a change - added another cop. I did this because of the fact that a player can camp at the bottom of the screen and avoid all cops forever. I changed the for loop (the i < 6) from( i < 5.)
+
+`            for (int i = 0; i < 6; i++)
+            {
+                area[i] = new Rectangle(x, y + 70 * i, 40, 40);
+                copSpeed[i] = speed.Next(1, 15);
+            }`
 
 ### High Score
 Adding a high score was a very good decision as a high score encourages people to play again and try and beat their high score.
