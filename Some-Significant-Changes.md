@@ -48,7 +48,7 @@ I put this in place with my checkScore function:
 ### Code Redeemer
 Another feature I added was a code redeemer. The player enters a code and the redeemer checks whether it is valid or not. I did this mainly to test my skills, not because it is a critical part of the game. I kept it because I thought it could be a bit of fun for people to guess codes.
 
-`        private void redeemButton_Click(object sender, EventArgs e)
+`       private void redeemButton_Click(object sender, EventArgs e)
         {
             // codes check if it is entered correctly
             if (redeemCode.Text == "CODE GOES HERE")
@@ -57,4 +57,5 @@ Another feature I added was a code redeemer. The player enters a code and the re
                 // result of code will appear here
             }
 
-        }`
+        }
+`
