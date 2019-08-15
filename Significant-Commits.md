@@ -50,7 +50,7 @@
 
 [Commenting part 2](https://github.com/Matthew-Adlam/assessment/commit/3d2a8c628bbdbe70713d6e3337e014233d7d436f) Continuing to comment my code
 
-[Commenting part 3](https://github.com/Matthew-Adlam/assessment/commit/388589e8d893c05fc0320aab66bfdc36bb15a1ee)
+[Commenting part 3](https://github.com/Matthew-Adlam/assessment/commit/388589e8d893c05fc0320aab66bfdc36bb15a1ee) Continuing to comment my code
 
 [Full List of Commits(even ones which did literally nothing)](https://github.com/Matthew-Adlam/assessment/commits/master)
 
