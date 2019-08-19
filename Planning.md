@@ -12,3 +12,5 @@
 * Obstacles
 * Start / Stop buttons
 * Instructions menu if the player needs rather than it appearing by default
+* Powerups
+* Themed characters - eg cops/robbers, planets/spaceship
