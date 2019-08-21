@@ -1,4 +1,4 @@
-Welcome to the assessment wiki!
+Welcome to the wiki! Here, I display my documentation and processes for the internal assessment that this whole repository is for. See the menu below.
 
 [Home](https://github.com/Matthew-Adlam/assessment/wiki)
 
