@@ -52,6 +52,11 @@
 
 [Commenting part 3](https://github.com/Matthew-Adlam/assessment/commit/388589e8d893c05fc0320aab66bfdc36bb15a1ee) Continuing to comment my code
 
+[Commenting part 4](https://github.com/Matthew-Adlam/assessment/commit/c1c50ef43f6cb4c3fcb7a4b1364c7230f2e723dd)
+Continuing to comment my code
+
+[Uploading images for wiki](https://github.com/Matthew-Adlam/assessment/commit/53d47b3c048d6b4aa2031f9e0a1f643f40b70553) Uploading images so my wiki will display images
+
 [Full List of Commits(even ones which did literally nothing)](https://github.com/Matthew-Adlam/assessment/commits/master)
 
 
