@@ -57,6 +57,8 @@ Continuing to comment my code
 
 [Uploading images for wiki](https://github.com/Matthew-Adlam/assessment/commit/53d47b3c048d6b4aa2031f9e0a1f643f40b70553) Uploading images so my wiki will display images
 
+[Some Touch Ups](https://github.com/Matthew-Adlam/assessment/commit/991679dda7deae39b257c2c9387b212e2d412d3e) Some final touch-ups of this game
+
 [Full List of Commits(even ones which did literally nothing)](https://github.com/Matthew-Adlam/assessment/commits/master)
 
 
